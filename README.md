@@ -42,6 +42,10 @@ stays comfortably above the 0.5 floor, and its gain stays positive at
 doubled costs. Refused checks shrink the account's check allowance, so
 nothing untested goes to the desk.
 
+A public-sample pass is not an official pass: the check's 256 paths are drawn
+fresh from a hidden prior, so candidate gains are discounted for selection
+overfitting and only submitted with margin above every floor and gate.
+
 ## Licence
 
 MIT — see `LICENSE`.
